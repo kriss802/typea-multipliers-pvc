@@ -1,0 +1,21 @@
+Cell area from LEF footprints (/home/install/FOUNDRY/digital/45nm/dig/lib/../lef/gsclib045_macro.lef)
+Cell              Count  Area/cell    Area(um2)
+AND2XL                1     1.3680       1.3680
+AOI21X1               1     1.7100       1.7100
+AOI222X1              1     3.0780       3.0780
+AOI22X1              21     2.0520      43.0920
+CLKXOR2X1            25     2.7360      68.4000
+DFFRHQX1             16     6.1560      98.4960
+INVX1                 2     0.6840       1.3680
+NAND2BX1              3     1.3680       4.1040
+NAND2X1              41     1.0260      42.0660
+NAND3X1               2     1.7100       3.4200
+NOR2BX1               1     1.3680       1.3680
+NOR2X1                3     1.0260       3.0780
+OA22X1                3     2.3940       7.1820
+OAI21X1               2     1.7100       3.4200
+OAI22X1              20     2.0520      41.0400
+OR2X1                 2     1.3680       2.7360
+XNOR2X1              45     2.3940     107.7300
+XOR2XL               11     2.7360      30.0960
+TOTAL 200 instances, cell area 463.7520 um2

@@ -1,0 +1,56 @@
+{
+ "EXACT": {
+  "pairs": 65536,
+  "rtl_equals_integer_product": 65536,
+  "ER": 0.0,
+  "MED": 0.0,
+  "NMED": 0.0,
+  "MRED": 0.0,
+  "maxED": 0,
+  "bias": 0.0,
+  "rtl_equals_python_model": 65536
+ },
+ "AA": {
+  "pairs": 65536,
+  "rtl_equals_integer_product": 65536,
+  "ER": 0.0,
+  "MED": 0.0,
+  "NMED": 0.0,
+  "MRED": 0.0,
+  "maxED": 0,
+  "bias": 0.0
+ },
+ "X1": {
+  "pairs": 65536,
+  "rtl_equals_integer_product": 45312,
+  "ER": 0.30859375,
+  "MED": 263.5,
+  "NMED": 0.004052287581699347,
+  "MRED": 0.015034785000782336,
+  "maxED": 4216,
+  "bias": -263.5,
+  "rtl_equals_python_model": 65536
+ },
+ "X2": {
+  "pairs": 65536,
+  "rtl_equals_integer_product": 59760,
+  "ER": 0.088134765625,
+  "MED": 65.875,
+  "NMED": 0.0010130718954248366,
+  "MRED": 0.002590184656876109,
+  "maxED": 4216,
+  "bias": -65.875,
+  "rtl_equals_python_model": 65536
+ },
+ "X3": {
+  "pairs": 65536,
+  "rtl_equals_integer_product": 64031,
+  "ER": 0.0229644775390625,
+  "MED": 16.46875,
+  "NMED": 0.00025326797385620916,
+  "MRED": 0.00044837691223368324,
+  "maxED": 4216,
+  "bias": -16.46875,
+  "rtl_equals_python_model": 65536
+ }
+}
