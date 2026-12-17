@@ -8,6 +8,7 @@ Code and results for: K. Saladi and Leela Kumari B, *Inter-Patient Evaluation of
 | `01_RTL_and_Verification/verification/` | Exhaustive testbench (all 65,536 operand pairs) and recorded results | Table 1 |
 | `01_RTL_and_Verification/scripts/vivado/` | Vivado batch scripts and out-of-context wrappers (Zynq-7020) | Tables 3, 4 |
 | `01_RTL_and_Verification/vivado_2023.2_check/` | Re-run of all seven designs in Vivado 2023.2 (reports and script); the paper's tables used Vivado 2022.2 | Tables 3, 4 |
+| `01_RTL_and_Verification/vivado_2023.2_evoapprox/` | EvoApproxLib multipliers in the same Vivado 2023.2 flow, with an X1/Exact reproduction check | Table 9 |
 | `01_RTL_and_Verification/rtl/bcnn_classifier/` | The synthesised binarised-CNN classifier with its Scharr-kernel edge-detection stage (module `Sobel_Hardware_machine`), in five builds, with its testbench image | Sec. 6 |
 | `02_RealTime_PVC_Framework/` | RT-PVC: streaming QRS detector, causal features, int8 1-D CNN, bit-exact multiplier models (incl. VK, PAC1, PAC2), trained model, thresholds and results | Sec. 5, Tables 6–8 |
 | `03_Genus_45nm/<design>/` | Cadence Genus 21.14 scripts (`run.tcl`, LEF-footprint area), SDC, RTL and reports for each multiplier | Table 2 |
