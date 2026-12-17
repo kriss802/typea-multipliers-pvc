@@ -13,6 +13,11 @@ Copy this folder into the repository root next to `02_RealTime_PVC_Framework/`. 
 ## Table 4 hardware columns and Fig. 3
 `python table4_fig3.py` (run in this folder) reads the Vivado 2023.2 reports in `../01_RTL_and_Verification/vivado_2023.2_check/` and `results/power_shuf.json`, and writes `results/table4_values.json` and `results/Figure_3.png`.
 
+## Checks added after review
+- `rtpvc_analysis/ana_incart_patient.py` (run in `results/`, argument: INCART folder): INCART paired bootstrap with the 32 patients, not the 75 records, as the resampled unit, grouped by the `# patient N` field of each PhysioNet header -> `results/ana_incart_patient.json` (Section 5.2).
+- `flow/power_perbeat.py` (run in `flow/` after `power_ab.py`): power of each of the 22 DS2 beats separately and the beat-to-beat spread of each saving -> `results/power_perbeat.json` (Section 5.3).
+- `block_diagrams.py`: Figs. 1 and 4 as black-on-white block diagrams -> `figures/`.
+
 ## Requirements
 `pip install yowasp-yosys numpy wfdb` and the Nangate 45 nm Open Cell Library (typical corner) from OpenROAD-flow-scripts, copied to `flow/ng45.lib`. The library and the EvoApproxLib circuits are not redistributed here.
 
