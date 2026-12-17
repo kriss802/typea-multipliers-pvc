@@ -1,0 +1,9 @@
+read_verilog Exact_compressor.v
+hierarchy -top Optimized_LUT_Apx_Comp_Multiplier
+synth -top Optimized_LUT_Apx_Comp_Multiplier -flatten
+dfflibmap -liberty ng45.lib
+abc -liberty ng45.lib -D 6950
+opt_clean -purge
+stat -liberty ng45.lib
+write_verilog -noattr Exact_compressor.plain.v
+write_json Exact_compressor.plain.json

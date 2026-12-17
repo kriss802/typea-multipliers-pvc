@@ -1,0 +1,9 @@
+read_verilog Exact_LUT.v
+hierarchy -top Exact_LUT_AA_Multiplier
+synth -top Exact_LUT_AA_Multiplier -flatten
+dfflibmap -liberty ng45.lib
+abc -liberty ng45.lib -D 6950
+opt_clean -purge
+stat -liberty ng45.lib
+write_verilog -noattr Exact_LUT.plain.v
+write_json Exact_LUT.plain.json

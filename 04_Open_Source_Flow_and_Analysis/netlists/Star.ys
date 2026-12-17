@@ -1,0 +1,9 @@
+read_verilog Star.v
+hierarchy -top Star_Multiplier
+synth -top Star_Multiplier -flatten
+dfflibmap -liberty ng45.lib
+abc -liberty ng45.lib -D 6950
+opt_clean -purge
+stat -liberty ng45.lib
+write_verilog -noattr Star.plain.v
+write_json Star.plain.json
