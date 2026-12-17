@@ -10,6 +10,9 @@ Copy this folder into the repository root next to `02_RealTime_PVC_Framework/`. 
 | `results/` | All outputs: `ana.json`, `power*.json`, `ops_big.json`, `near.json`, per-beat scores (`ds2.npz`, `incart.npz`), Table 9 results (`power_ab.json`, `evo_*.json`, `evo_*_scores.npz`) | |
 | `netlists/` | Yosys 0.71 mapped netlists, scripts and logs of the nine designs in Table 9 | Table 9 |
 
+## Table 4 hardware columns and Fig. 3
+`python table4_fig3.py` (run in this folder) reads the Vivado 2023.2 reports in `../01_RTL_and_Verification/vivado_2023.2_check/` and `results/power_shuf.json`, and writes `results/table4_values.json` and `results/Figure_3.png`.
+
 ## Requirements
 `pip install yowasp-yosys numpy wfdb` and the Nangate 45 nm Open Cell Library (typical corner) from OpenROAD-flow-scripts, copied to `flow/ng45.lib`. The library and the EvoApproxLib circuits are not redistributed here.
 
